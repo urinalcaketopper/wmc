@@ -5,14 +5,9 @@
 @tailwind utilities;
 
 body {
-  background-color: #1a202c; 
-  color: #E2E8F0; 
-  font-family: 'Inter', sans-serif; 
+  font-family: 'Inter', sans-serif;
 }
 
 
 h1, h2, h3, h4, h5, h6 {
-    font-family: 'Playfair Display', serif;
-    color: #FFFFFF; 
-}
-
+    font-family: 'Playfair Display', serif;}

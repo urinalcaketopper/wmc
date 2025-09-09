@@ -50,7 +50,7 @@ function ScrollingContent({ sections, setActiveImage }) {
             {section.title}
           </h2>
           <p className="text-lg text-slate-600 dark:text-slate-400 max-w-lg">
-            {section.text}
+            {section.description}
           </p>
         </section>
       ))}
