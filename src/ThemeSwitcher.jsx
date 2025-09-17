@@ -4,7 +4,7 @@ function ThemeSwitcher({ theme, toggleTheme }) {
   return (
     <button
       onClick={toggleTheme}
-      className="fixed top-2 right-6 z-50 p-3 rounded-full bg-gray-200 dark:bg-slate-800 text-gray-800 dark:text-gray-200 shadow-md hover:scale-110 transition-transform"
+      className="fixed top-2 right-12 z-50 p-3 rounded-full bg-gray-200 dark:bg-slate-800 text-gray-800 dark:text-gray-200 shadow-md hover:scale-110 transition-transform"
       aria-label="Toggle theme"
     >
       {theme === 'dark' ? (
